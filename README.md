@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/Devender6052/leetcode/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/Devender6052/leetcode/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/Devender6052/leetcode/tree/master/0344-reverse-string) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Devender6052/leetcode/tree/master/1796-second-largest-digit-in-a-string) |
 ## Hash Table
 |  |
 | ------- |
@@ -46,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/Devender6052/leetcode/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/Devender6052/leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0560-subarray-sum-equals-k](https://github.com/Devender6052/leetcode/tree/master/0560-subarray-sum-equals-k) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Devender6052/leetcode/tree/master/1796-second-largest-digit-in-a-string) |
 ## Divide and Conquer
 |  |
 | ------- |
